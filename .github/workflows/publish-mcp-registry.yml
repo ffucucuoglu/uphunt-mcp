@@ -1,0 +1,18 @@
+# Publishes server.json to the official MCP registry. Run it after `npm publish`:
+# the registry checks that the npm version exists and carries the same mcpName.
+name: Publish to MCP registry
+on:
+  workflow_dispatch:
+permissions:
+  id-token: write # GitHub OIDC login to the registry, no stored secret
+  contents: read
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install mcp-publisher
+        run: curl -fsSL https://github.com/modelcontextprotocol/registry/releases/latest/download/mcp-publisher_linux_amd64.tar.gz | tar xz mcp-publisher
+      - run: ./mcp-publisher validate
+      - run: ./mcp-publisher login github-oidc
+      - run: ./mcp-publisher publish
