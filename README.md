@@ -94,6 +94,12 @@ Quit the client fully and open it again.
 
 `get_market_stats` reads the open [Upwork jobs dataset](https://github.com/ffucucuoglu/upwork-jobs-dataset), computed by UpHunt from public job postings. The figures are what clients listed, not what freelancers were paid. Each answer states the period it covers.
 
+## Listed on Glama
+
+[![uphunt-mcp on Glama](https://glama.ai/mcp/servers/ffucucuoglu/uphunt-mcp/badges/score.svg)](https://glama.ai/mcp/servers/ffucucuoglu/uphunt-mcp)
+
+On the [Glama listing](https://glama.ai/mcp/servers/ffucucuoglu/uphunt-mcp) you can browse the server's tools, check its quality score, and test it online with the [MCP Inspector](https://glama.ai/mcp/inspector) before you install it.
+
 ## Links
 
 - [Upwork MCP server overview](https://uphunt.io/mcp-server)
