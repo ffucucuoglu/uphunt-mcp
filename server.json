@@ -1,0 +1,30 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.ffucucuoglu/uphunt-mcp",
+  "title": "UpHunt: Upwork jobs and market data",
+  "description": "Search AI-scored Upwork jobs, research clients, and get free Upwork market statistics.",
+  "version": "0.2.0",
+  "websiteUrl": "https://uphunt.io/mcp-server",
+  "repository": {
+    "url": "https://github.com/ffucucuoglu/uphunt-mcp",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "uphunt-mcp",
+      "version": "0.2.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "UPHUNT_API_KEY",
+          "description": "UpHunt API key from Settings, API in the dashboard. Optional: get_market_stats works without it.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
